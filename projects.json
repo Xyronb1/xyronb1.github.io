@@ -1,0 +1,96 @@
+{
+  "owner": "Xyronb1",
+  "name": "Xyron",
+  "site": "https://xyronb1.github.io",
+  "projects": [
+    {
+      "repo": "Xyron-Voice-Changer",
+      "title": "Xyron Voice Changer",
+      "image": "voice-changer.webp",
+      "image_pos": "top",
+      "platforms": [
+        "Windows 10/11"
+      ],
+      "language": "Python",
+      "release": true,
+      "page": "https://xyronb1.github.io/Xyron-Voice-Changer/",
+      "tr": "Windows için ücretsiz, açık kaynak, gerçek zamanlı ses değiştirici. Formant korumalı perde kaydırma, 37 hazır ses ve stüdyo efektleri. Discord, OBS ve oyunlarla çalışır.",
+      "en": "Free, open-source real-time voice changer for Windows. Formant-aware pitch shifting, 37 voice presets and studio effects. Works with Discord, OBS and games."
+    },
+    {
+      "repo": "XR-Net",
+      "title": "XR Net",
+      "image": "xr-net.webp",
+      "platforms": [
+        "Windows 10/11",
+        "Linux"
+      ],
+      "language": "C# · Python",
+      "release": true,
+      "tr": "Tek tuşla erişim engeli aşma ve ağ hızlandırma. Hattında çalışan yöntemi kendisi bulur. Türkçe arayüz, Windows ve Linux için 35'er hızlandırma ayarı.",
+      "en": "One-click DPI bypass and network tuning for Windows 10/11 and Linux. Finds the method that works on your line by itself. Turkish UI, 35 network tweaks per OS."
+    },
+    {
+      "repo": "xchess",
+      "title": "Xchess",
+      "image": "xchess.webp",
+      "platforms": [
+        "Windows",
+        "Android",
+        "Tarayıcı|Browser"
+      ],
+      "language": "JavaScript",
+      "release": true,
+      "tr": "Sınırsız, çevrimdışı satranç antrenmanı. İnsan gibi oynayan 37 bot, her oyundan sonra Stockfish 19 analizi, 300 bulmaca, 251 ders. Reklam yok, hesap yok.",
+      "en": "Unlimited offline chess training. 37 human-like bots, Stockfish 19 game review after every game, 300 puzzles, 251 lessons. No ads, no account."
+    },
+    {
+      "repo": "XyronCenter",
+      "title": "XyronCenter",
+      "image": "xyroncenter.webp",
+      "platforms": [
+        "Windows"
+      ],
+      "language": "JavaScript · Electron",
+      "release": true,
+      "tr": "Windows için tam ekran, bilim kurgu havasında bir çalışma ekranı. Gerçek terminal (ConPTY), canlı donanım bilgisi, işlem yöneticisi ve dosya gezgini tek siyah ekranda.",
+      "en": "Full-screen sci-fi HUD workstation for Windows. A real ConPTY terminal, live hardware telemetry, a process manager and a synced file browser on one black screen."
+    },
+    {
+      "repo": "XR-Osint",
+      "title": "XR Osint",
+      "image": "xr-osint.webp",
+      "platforms": [
+        "Windows"
+      ],
+      "language": "Python",
+      "release": true,
+      "tr": "Kullanıcı adı ve fotoğraf araştırma aracı. Kullanıcı adı varyasyonları, 70'ten fazla sitede kontrol, EXIF/GPS ve görüntü incelemesi, koyu/açık arayüz.",
+      "en": "Username and photo intelligence suite for Windows. A username variation engine, checks on 70+ sites, EXIF/GPS and image forensics, dark and light UI."
+    },
+    {
+      "repo": "XR-Steam-Idle",
+      "title": "XR Steam Idle",
+      "image": "xr-steam-idle.svg",
+      "platforms": [
+        "Android 8.0+"
+      ],
+      "language": "Kotlin",
+      "release": true,
+      "tr": "Steam oyunlarını Android telefonundan açık gösterir (idle). Steam Guard onayı, otomatik yeniden bağlanma, aynı anda 32 oyuna kadar.",
+      "en": "Idle your Steam library from your Android phone. Steam Guard approval, auto-reconnect, up to 32 games at once. Kotlin and Jetpack Compose."
+    },
+    {
+      "repo": "Flag-Judge",
+      "title": "Flag Judge",
+      "image": "flag-judge.svg",
+      "platforms": [
+        "Claude Code"
+      ],
+      "language": "JavaScript · Node.js",
+      "release": false,
+      "tr": "Claude Code için arka planda çalışan bir beceri. Model düşürmelerini ve politika retlerini sıfır token maliyetle yakalar, takılan cümleyi az token harcayan birkaç denemeyle bulur.",
+      "en": "Passive Claude Code skill that catches model downgrades and policy refusals at zero token cost, then pinpoints the exact flagged sentence with a few low-token probes."
+    }
+  ]
+}

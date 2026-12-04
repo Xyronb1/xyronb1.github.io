@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="XR Steam Idle — idle your Steam library from your Android phone">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101830"/>
+      <stop offset="0.55" stop-color="#0B0F1A"/>
+      <stop offset="1" stop-color="#070A12"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+    <radialGradient id="glowC" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowV" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#A78BFA" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1A2235" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="360" rx="24" fill="url(#bg)"/>
+  <rect width="1280" height="360" rx="24" fill="url(#grid)" opacity="0.55"/>
+  <circle cx="190" cy="120" r="260" fill="url(#glowC)"/>
+  <circle cx="1120" cy="300" r="300" fill="url(#glowV)"/>
+
+  <!-- app mark -->
+  <g transform="translate(110 92)">
+    <rect width="176" height="176" rx="48" fill="url(#accent)"/>
+    <text x="88" y="114" text-anchor="middle" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif"
+          font-size="78" font-weight="900" letter-spacing="-3" fill="#070A12">XR</text>
+  </g>
+
+  <!-- title -->
+  <text x="340" y="160" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="68" font-weight="900"
+        letter-spacing="4" fill="#E5E7EB">XR STEAM IDLE</text>
+  <text x="342" y="212" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="26" fill="#94A3B8">
+    Idle your Steam library straight from your Android phone.
+  </text>
+
+  <!-- feature pills -->
+  <g font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="18" font-weight="600">
+    <g transform="translate(342 244)">
+      <rect width="196" height="40" rx="20" fill="#22D3EE" fill-opacity="0.12" stroke="#22D3EE" stroke-opacity="0.45"/>
+      <circle cx="22" cy="20" r="5" fill="#34D399"/>
+      <text x="38" y="26" fill="#E5E7EB">Up to 32 games</text>
+    </g>
+    <g transform="translate(552 244)">
+      <rect width="218" height="40" rx="20" fill="#22D3EE" fill-opacity="0.12" stroke="#22D3EE" stroke-opacity="0.45"/>
+      <circle cx="22" cy="20" r="5" fill="#34D399"/>
+      <text x="38" y="26" fill="#E5E7EB">Auto-reconnect</text>
+    </g>
+    <g transform="translate(784 244)">
+      <rect width="250" height="40" rx="20" fill="#A78BFA" fill-opacity="0.12" stroke="#A78BFA" stroke-opacity="0.45"/>
+      <circle cx="22" cy="20" r="5" fill="#34D399"/>
+      <text x="38" y="26" fill="#E5E7EB">Steam Guard approval</text>
+    </g>
+  </g>
+
+  <!-- hourglass -->
+  <g transform="translate(1086 70) scale(1.6)" opacity="0.9">
+    <path fill="#22D3EE" d="M36,30h36v4h-3c0,9 -5,14 -10,20c5,6 10,11 10,20h3v4H36v-4h3c0,-9 5,-14 10,-20c-5,-6 -10,-11 -10,-20h-3z"/>
+    <path fill="#0B0F1A" d="M44,34h20c0,7 -4,11 -10,17c-6,-6 -10,-10 -10,-17zM44,74c0,-6 4,-10 10,-15c6,5 10,9 10,15z"/>
+    <path fill="#A78BFA" d="M56,40l-8,14h6l-3,12l9,-16h-6z"/>
+  </g>
+</svg>
